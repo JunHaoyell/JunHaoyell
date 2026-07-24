@@ -1,7 +1,7 @@
 ### Hi there 👋
 ### I am Yell Min Thu
 🔭  
-### 🌱 I’m currently learning BTEC Higher National Diploma in Computing
+### 🌱 I’m student at University of Waikato and High value Scholarship Holder for the first entry (NZD15000)
 
 💬 Ask me about ...
 ## Skills
