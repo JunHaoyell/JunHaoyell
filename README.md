@@ -1,7 +1,7 @@
 ### Hi there 👋
 ### I am Yell Min Thu
 🔭  
-### 🌱 I’m student at University of Waikato and High value Scholarship Holder for the first entry (NZD15000)
+### 🌱 I’m a student at University of Waikato and have been awarded a prestigious NZD 15,000 scholarship for new international students.
 
 💬 Ask me about ...
 ## Skills
